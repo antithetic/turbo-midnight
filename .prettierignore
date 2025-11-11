@@ -1,0 +1,47 @@
+# Dependencies
+node_modules
+**/node_modules
+
+# Build outputs
+dist
+build
+**/dist
+**/build
+
+# Next.js
+.next
+**/.next
+out
+**/out
+.vercel
+**/.vercel
+.output
+**/.output
+
+# Turborepo cache/artifacts
+.turbo
+**/.turbo
+
+# Coverage and caches
+coverage
+**/coverage
+.cache
+**/.cache
+.eslintcache
+
+# Public/static assets (images, svgs, fonts, etc.)
+public
+**/public
+
+# Lockfiles
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Misc tooling/project files
+.vscode
+.idea
+*.log
+*.snap
+
+
